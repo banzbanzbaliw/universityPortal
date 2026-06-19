@@ -1,0 +1,6 @@
+{
+  "name": "Attendance Monitoring System",
+  "description": "A comprehensive system for teachers and students to manage sections, schedules, enrollments, and track daily attendance records.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
